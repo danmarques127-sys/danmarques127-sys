@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="36" viewBox="0 0 113 36" role="img" aria-label="DEV.to">
+  <title>DEV.to</title>
+  <rect x=".5" y=".5" width="112" height="35" rx="9" fill="#101b2b" stroke="#35465b"/>
+  <g transform="translate(12 9)" fill="none" stroke="#b9abff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4l3 3M2 16l4-1L16 5a2.2 2.2 0 0 0-3-3L3 12z"/></g>
+  <text x="39" y="23" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#f3f6fa">DEV.to</text>
+  <path d="M91 22l8-8m-7 0h7v7" fill="none" stroke="#b9abff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

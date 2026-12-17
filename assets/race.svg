@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="173" height="36" viewBox="0 0 173 36" role="img" aria-label="Race simulator">
+  <title>Race simulator</title>
+  <rect x=".5" y=".5" width="172" height="35" rx="9" fill="#101b2b" stroke="#35465b"/>
+  <g transform="translate(12 9)" fill="none" stroke="#ff967e" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17V2c5-4 9 4 15 0v10c-6 4-10-4-15 0M7 1v10m5-8v10M2 7c5-4 9 4 15 0"/></g>
+  <text x="39" y="23" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#f3f6fa">Race simulator</text>
+  <path d="M151 22l8-8m-7 0h7v7" fill="none" stroke="#ff967e" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

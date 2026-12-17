@@ -1,153 +1,84 @@
-<!--
-Dan Marques — GitHub Profile README
-Theme: Black / Gold / Galactic / Epic
-Tone: Senior • Product Engineer • Builder of Long-Lived Systems
--->
-
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Dan Marques — Galactic Systems Architect" />
+  <img src="./assets/hero.svg" width="100%" alt="Dan Marques — Software engineer and game producer based in Massachusetts, USA">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=FFD700&center=true&vCenter=true&width=1100&lines=Product-driven+Full-Stack+Engineer;Secure+SaaS+Platforms+%7C+Data-driven+Systems;Simulation+Engines+%7C+Deterministic+Game+Logic;Architecture-first.+Built+for+longevity." />
+  <a href="mailto:marquesdangelo@hotmail.com"><img src="./assets/email.svg" alt="Email Dan Marques"></a>
+  <a href="https://www.linkedin.com/in/d%C3%A2ngelo-marques-576144395/"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://github.com/danmarques127-sys?tab=repositories"><img src="./assets/code.svg" alt="Browse my public repositories"></a>
+  <a href="https://dev.to/danmarques127sys"><img src="./assets/writing.svg" alt="DEV.to profile"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/danmarques127-sys">
-    <img src="https://img.shields.io/github/followers/danmarques127-sys?label=Follow&style=for-the-badge&color=FFD700&labelColor=020617">
-  </a>
-  <a href="mailto:marquesdangelo@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-020617?style=for-the-badge&logo=gmail&logoColor=FFD700">
-  </a>
-  <a href="https://www.linkedin.com/in/dângelo-marques-576144395/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-FFD700?style=for-the-badge&logo=linkedin&logoColor=020617">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=danmarques127-sys&style=for-the-badge&color=020617&label=PROFILE+VIEWS" />
-</p>
+I’m **Dan Marques**, a software engineer, entrepreneur and game producer in Massachusetts. I co-own **Moriah Business Solutions**, where I build software for contractors and service businesses.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ROLE-Systems%20Architect-020617?style=for-the-badge&color=FFD700&labelColor=020617" />
-  <img src="https://img.shields.io/badge/FOCUS-Architecture%20%26%20Simulation-020617?style=for-the-badge&color=E5E7EB" />
-  <img src="https://img.shields.io/badge/MINDSET-Product%20Over%20Hype-020617?style=for-the-badge&color=E5E7EB" />
-</p>
+My work spans two very different maps. In **Moriah System**, I use building permits to help contractors decide which job sites to visit. In **REGNUM**, I design the choices a ruler faces in medieval Iberia.
+
+<details>
+<summary><strong>Em português · Sobre mim</strong></summary>
+
+Sou Dan Marques, empresário, desenvolvedor e produtor de jogos em Massachusetts. Sou sócio da **Moriah Business Solutions**, onde crio sistemas e automações para empresas de construção e serviços.
+
+Muito do que desenvolvo nasce nas visitas a obras. Quando a equipe de carpintaria ainda está montando a estrutura, preciso registrar o que vi e saber quando voltar para medir o isolamento. É por isso que estou criando o **Moriah System**. Também dirijo o **REGNUM**, um jogo de estratégia medieval ambientado na Península Ibérica em 1066.
+
+</details>
+
+## What I’m building
+
+### Moriah System
+
+A platform for construction and field service teams. It connects building permits, site visits, estimates and follow-ups so the team can pick up where the last conversation ended.
+
+<details>
+<summary><strong>How a permit becomes a follow-up</strong> · Node.js, SQLite, Python</summary>
+
+A permit can tell us where construction is happening. A site visit tells us whether the job is ready for a trade like insulation. If framing is still underway, the useful next step is to record what we saw and schedule a return visit. That history stays with the opportunity when it’s time to prepare an estimate.
+
+</details>
+
+### REGNUM
+
+I direct and produce a grand strategy game set in **Iberia in 1066**. A battle can change who holds a town, how much of the army makes it home and what the ruler can afford to do next.
+
+<details>
+<summary><strong>Inside a campaign decision</strong> · Unity, C#, Blender</summary>
+
+Imagine a fortress within reach and an army running low on supplies. Do you continue the siege or pull back while you can still feed your troops? I design the connections between the campaign map, the economy and the battlefield so that a victory can still leave a kingdom vulnerable.
+
+REGNUM is in pre-alpha at Moriah Studios.
+
+</details>
+
+## Explore the code
+
+Select a badge to open the source file or a project name to browse the repository.
+
+[![Read the race simulator in C#](./assets/race.svg)](https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine/blob/main/Assets/Scripts/SimpleRaceSimulator.cs)
+
+**[Open Wheel Racing Manager](https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine)** · C# and Unity  
+The simulator runs practice, qualifying, sprints and races. A separate [regulations module](https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine/blob/main/Assets/Scripts/Core/Season/RegulationChangeGenerator.cs) changes the rules between seasons.
+
+[![Read the workout plan editor in PHP](./assets/fitness.svg)](https://github.com/danmarques127-sys/rbpersonaltrainer/blob/main/dashboards/pro/trainer_workout_plan_edit.php)
+
+**[RB Personal Trainer](https://github.com/danmarques127-sys/rbpersonaltrainer)** · PHP, MySQL and JavaScript  
+Trainers can put together workout plans, review client check-ins and track progress over time.
+
+[![Read the gallery controls in JavaScript](./assets/gallery.svg)](https://github.com/danmarques127-sys/lupa-services/blob/main/assets/js/gallery.js)
+
+**[Lupa Painting](https://github.com/danmarques127-sys/lupa-services)** · JavaScript, HTML and CSS  
+Homeowners can browse finished projects using swipe gestures or keyboard controls, then [request an estimate](https://lupaservices.com/).
+
+<details>
+<summary><strong>More web work and tools</strong></summary>
+
+- [Zach’s Quality Services](https://github.com/danmarques127-sys/zachs-quality-services) · Commercial cleaning website with a PHP publishing tool for maintenance tips.
+- [Thalita’s Cleaning](https://github.com/danmarques127-sys/thalitas-cleaning) · A Python build script turns page templates into a static website for a cleaning company.
+
+I also work with React, Flutter, GitHub Actions and Docker.
+
+</details>
 
 ---
 
-## 🧠 About Me
+**Working on a construction tool, a simulation or a strategy game?** [Email me](mailto:marquesdangelo@hotmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/d%C3%A2ngelo-marques-576144395/). I speak English and Portuguese.
 
-I’m a **product-driven full-stack engineer** focused on building **production-grade systems** — not demos, not experiments, not disposable code.
-
-My work spans **SaaS platforms**, **business systems**, and **data-driven simulation engines**, guided by:
-
-- **clarity over cleverness**
-- **structure over chaos**
-- **longevity over hype**
-
-I design software the way infrastructure is designed:  
-to **carry weight**, **survive scale**, and **evolve without collapsing**.
-
----
-
-## 🛠️ What I Build
-
-🟡 **SaaS Platforms**  
-Authentication • Roles • Dashboards • Secure business logic
-
-🟡 **Business & Service Websites**  
-SEO-first • Performance-focused • Conversion-aware
-
-🟡 **Internal Systems & Tools**  
-Admin panels • Data workflows • Automation
-
-🟡 **Simulation & Game Engines**  
-Rulesets • Seasons • Deterministic logic • Data-driven systems (Unity / C#)
-
----
-
-## 🧩 Tech Stack
-
-### 🌐 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
----
-
-### ⚙️ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=php,mysql,python,nodejs,dart,flutter" />
-</p>
-
----
-
-### 🧠 Systems & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,unity,cs" />
-</p>
-
----
-
-### 🧪 Languages & Experiments
-<p>
-  <img src="https://skillicons.dev/icons?i=hack" />
-</p>
-
-
----
-
-## 📌 Featured Projects
-
-🚀 **RB Personal Trainer — SaaS Platform**  
-Multi-role platform with authentication, dashboards, goal tracking, and secure sessions  
-**Stack:** PHP • MySQL • JavaScript
-
-🏁 **Open-Wheel Racing Manager — Simulation Engine**  
-Simulation-first racing manager with seasons, drivers, teams, and regulation systems  
-**Stack:** C# • Unity
-
-🏢 **Zach’s Quality Services — Business Website**  
-Production website for a real company, focused on SEO, performance, and conversions  
-**Stack:** HTML • CSS • JavaScript
-
-➡️ Explore the pinned repositories below.
-
----
-
-## 🗺️ Roadmap
-
-- 🔹 Harden SaaS architecture and documentation
-- 🔹 Expand automated testing and CI pipelines
-- 🔹 Expose APIs for mobile and external integrations
-- 🔹 Advance simulation engines with AI-driven systems
-- 🔹 Evolve projects into fully polished products
-
---- 
-
-## 📊 GitHub Activity  
-
-<p align="center"> 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=danmarques127-sys&theme=dark&hide_border=true" /> 
-</p> 
-
-<p align="center"> 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=danmarques127-sys&bg_color=020617&color=FFD700&line=FFD700&point=E5E7EB&hide_border=true" /> 
-</p>
-
----
-
-## 🤝 Let’s Connect
-
-- 📧 Email: marquesdangelo@hotmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/dângelo-marques-576144395/  
-- 🧠 Dev.to: https://dev.to/danmarques127sys  
-- 📸 Instagram: https://www.instagram.com/dangelomarques_26/
-
----
-
-<p align="center">
-  <i>“Good software is not rushed. It is designed, tested, and allowed to live.”</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,100:020617&height=160&section=footer" />
-</p>
+[Instagram](https://www.instagram.com/dangelomarques_26/) · [DEV.to](https://dev.to/danmarques127sys)
