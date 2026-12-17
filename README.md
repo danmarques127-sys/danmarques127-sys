@@ -1,84 +1,37 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Dan Marques — Software engineer and game producer based in Massachusetts, USA">
+  <img src="./assets/hero.svg" alt="Dan Marques · Software engineer and game producer · Massachusetts, USA · EN / PT-BR" width="100%">
 </p>
 
 <p align="center">
-  <a href="mailto:marquesdangelo@hotmail.com"><img src="./assets/email.svg" alt="Email Dan Marques"></a>
+  <a href="mailto:marquesdangelo@hotmail.com"><img src="./assets/email.svg" alt="Email"></a>
   <a href="https://www.linkedin.com/in/d%C3%A2ngelo-marques-576144395/"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://github.com/danmarques127-sys?tab=repositories"><img src="./assets/code.svg" alt="Browse my public repositories"></a>
-  <a href="https://dev.to/danmarques127sys"><img src="./assets/writing.svg" alt="DEV.to profile"></a>
+  <a href="https://github.com/danmarques127-sys?tab=repositories"><img src="./assets/code.svg" alt="All repos"></a>
+  <a href="https://dev.to/danmarques127sys"><img src="./assets/writing.svg" alt="DEV.to"></a>
+  <a href="https://www.instagram.com/dangelomarques_26/"><img src="./assets/instagram.svg" alt="Instagram"></a>
 </p>
 
-I’m **Dan Marques**, a software engineer, entrepreneur and game producer in Massachusetts. I co-own **Moriah Business Solutions**, where I build software for contractors and service businesses.
+<p align="center">
+  I run a business, build software for service teams, and simulate race weekends in Unity.
+</p>
 
-My work spans two very different maps. In **Moriah System**, I use building permits to help contractors decide which job sites to visit. In **REGNUM**, I design the choices a ruler faces in medieval Iberia.
+<p align="center">
+  <a href="https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine"><img src="./assets/race.svg" alt="Open Wheel Racing · Race simulation · Unity  /  C#" width="218"></a>
+  <a href="https://github.com/danmarques127-sys/rbpersonaltrainer"><img src="./assets/fitness.svg" alt="RB Personal Trainer · Workout planning · PHP  /  MySQL" width="218"></a>
+  <a href="https://github.com/danmarques127-sys/lupa-services"><img src="./assets/gallery.svg" alt="Lupa Painting · Project gallery · JavaScript  /  CSS" width="218"></a>
+</p>
 
-<details>
-<summary><strong>Em português · Sobre mim</strong></summary>
-
-Sou Dan Marques, empresário, desenvolvedor e produtor de jogos em Massachusetts. Sou sócio da **Moriah Business Solutions**, onde crio sistemas e automações para empresas de construção e serviços.
-
-Muito do que desenvolvo nasce nas visitas a obras. Quando a equipe de carpintaria ainda está montando a estrutura, preciso registrar o que vi e saber quando voltar para medir o isolamento. É por isso que estou criando o **Moriah System**. Também dirijo o **REGNUM**, um jogo de estratégia medieval ambientado na Península Ibérica em 1066.
-
-</details>
-
-## What I’m building
-
-### Moriah System
-
-A platform for construction and field service teams. It connects building permits, site visits, estimates and follow-ups so the team can pick up where the last conversation ended.
-
-<details>
-<summary><strong>How a permit becomes a follow-up</strong> · Node.js, SQLite, Python</summary>
-
-A permit can tell us where construction is happening. A site visit tells us whether the job is ready for a trade like insulation. If framing is still underway, the useful next step is to record what we saw and schedule a return visit. That history stays with the opportunity when it’s time to prepare an estimate.
-
-</details>
-
-### REGNUM
-
-I direct and produce a grand strategy game set in **Iberia in 1066**. A battle can change who holds a town, how much of the army makes it home and what the ruler can afford to do next.
-
-<details>
-<summary><strong>Inside a campaign decision</strong> · Unity, C#, Blender</summary>
-
-Imagine a fortress within reach and an army running low on supplies. Do you continue the siege or pull back while you can still feed your troops? I design the connections between the campaign map, the economy and the battlefield so that a victory can still leave a kingdom vulnerable.
-
-REGNUM is in pre-alpha at Moriah Studios.
-
-</details>
-
-## Explore the code
-
-Select a badge to open the source file or a project name to browse the repository.
-
-[![Read the race simulator in C#](./assets/race.svg)](https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine/blob/main/Assets/Scripts/SimpleRaceSimulator.cs)
-
-**[Open Wheel Racing Manager](https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine)** · C# and Unity  
-The simulator runs practice, qualifying, sprints and races. A separate [regulations module](https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine/blob/main/Assets/Scripts/Core/Season/RegulationChangeGenerator.cs) changes the rules between seasons.
-
-[![Read the workout plan editor in PHP](./assets/fitness.svg)](https://github.com/danmarques127-sys/rbpersonaltrainer/blob/main/dashboards/pro/trainer_workout_plan_edit.php)
-
-**[RB Personal Trainer](https://github.com/danmarques127-sys/rbpersonaltrainer)** · PHP, MySQL and JavaScript  
-Trainers can put together workout plans, review client check-ins and track progress over time.
-
-[![Read the gallery controls in JavaScript](./assets/gallery.svg)](https://github.com/danmarques127-sys/lupa-services/blob/main/assets/js/gallery.js)
-
-**[Lupa Painting](https://github.com/danmarques127-sys/lupa-services)** · JavaScript, HTML and CSS  
-Homeowners can browse finished projects using swipe gestures or keyboard controls, then [request an estimate](https://lupaservices.com/).
-
-<details>
-<summary><strong>More web work and tools</strong></summary>
-
-- [Zach’s Quality Services](https://github.com/danmarques127-sys/zachs-quality-services) · Commercial cleaning website with a PHP publishing tool for maintenance tips.
-- [Thalita’s Cleaning](https://github.com/danmarques127-sys/thalitas-cleaning) · A Python build script turns page templates into a static website for a cleaning company.
-
-I also work with React, Flutter, GitHub Actions and Docker.
-
-</details>
-
----
-
-**Working on a construction tool, a simulation or a strategy game?** [Email me](mailto:marquesdangelo@hotmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/d%C3%A2ngelo-marques-576144395/). I speak English and Portuguese.
-
-[Instagram](https://www.instagram.com/dangelomarques_26/) · [DEV.to](https://dev.to/danmarques127sys)
+<p align="center">
+  <a href="https://github.com/danmarques127-sys/lupa-services/blob/main/assets/js/gallery.js"><img src="./assets/js.svg" alt="JavaScript"></a>
+  <img src="./assets/react.svg" alt="React">
+  <img src="./assets/node.svg" alt="Node.js">
+  <a href="https://github.com/danmarques127-sys/thalitas-cleaning/blob/main/site-src/thalitas-cleaning/build.py"><img src="./assets/python.svg" alt="Python"></a>
+  <a href="https://github.com/danmarques127-sys/rbpersonaltrainer/blob/main/dashboards/pro/trainer_workout_plan_edit.php"><img src="./assets/php.svg" alt="PHP"></a>
+  <img src="./assets/flutter.svg" alt="Flutter">
+  <br>
+  <a href="https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine/blob/main/Assets/Scripts/SimpleRaceSimulator.cs"><img src="./assets/csharp.svg" alt="C#"></a>
+  <a href="https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine/tree/main/Assets/Scripts"><img src="./assets/unity.svg" alt="Unity"></a>
+  <img src="./assets/blender.svg" alt="Blender">
+  <img src="./assets/docker.svg" alt="Docker">
+  <a href="https://github.com/danmarques127-sys/open-wheel-racing-manager-sim-engine/commits/main/"><img src="./assets/git.svg" alt="Git"></a>
+  <a href="https://github.com/danmarques127-sys/thalitas-cleaning/blob/main/.github/workflows/link-check.yml"><img src="./assets/actions.svg" alt="GitHub Actions"></a>
+</p>

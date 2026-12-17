@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" role="img" aria-label="GitHub Actions">
+<title>GitHub Actions</title>
+<rect x=".5" y=".5" width="107" height="35" rx="8" fill="#14171f" stroke="#343944"/><g transform="translate(9 8) scale(0.82)"><g fill="none" stroke="#78adff" stroke-width="1.8"><circle cx="6" cy="6" r="5"/><circle cx="19" cy="11" r="3.4"/><circle cx="19" cy="20" r="3.4"/></g><path d="M4 6l1.5 1.5L8.5 4M6 11v6q0 3 3 3h6M6 15q0-4 4-4h5" fill="none" stroke="#78adff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g><text x="36" y="23" fill="#eceff5" font-family="Arial, Helvetica, sans-serif" font-size="13.2" font-weight="600" letter-spacing="-0.15">Actions</text>
+</svg>

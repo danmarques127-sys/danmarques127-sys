@@ -1,7 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="113" height="36" viewBox="0 0 113 36" role="img" aria-label="DEV.to">
-  <title>DEV.to</title>
-  <rect x=".5" y=".5" width="112" height="35" rx="9" fill="#101b2b" stroke="#35465b"/>
-  <g transform="translate(12 9)" fill="none" stroke="#b9abff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4l3 3M2 16l4-1L16 5a2.2 2.2 0 0 0-3-3L3 12z"/></g>
-  <text x="39" y="23" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#f3f6fa">DEV.to</text>
-  <path d="M91 22l8-8m-7 0h7v7" fill="none" stroke="#b9abff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="38" viewBox="0 0 113 38" role="img" aria-label="DEV.to">
+<title>DEV.to</title>
+<rect x=".5" y=".5" width="112" height="37" rx="10" fill="#0c0e14" stroke="#30343e"/><g transform="translate(12 10) scale(0.75)"><rect y="2" width="24" height="20" rx="4" fill="#d5c4ff"/><text x="1.5" y="16" fill="#0c0e14" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="900" letter-spacing="-0.5">DEV</text></g><text x="38" y="24" fill="#f6f6fa" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="0">DEV.to</text><path d="M90 23l9-9m-8 0h8v8" fill="none" stroke="#bda6ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
